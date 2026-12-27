@@ -1,0 +1,62 @@
+
+    <!DOCTYPE html>
+	<html>
+		<head>
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+			<meta name="keywords" content="softaculous, software, Webuzo" />
+			<link rel="shortcut icon" href="https://server1.lynomia.com:2005/themes/default/images/favicon.ico" />
+			<title>Webuzo - Admin Panel</title>
+			<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+			<link rel="stylesheet" type="text/css" href="https://server1.lynomia.com:2005/themes/default/bootstrap/css/bootstrap.min.css" />
+			<link rel="stylesheet" type="text/css" href="https://server1.lynomia.com:2005/themes/default/css/login.css?4.9.7" />
+		</head>
+		<body>
+			<div class="trail">
+				<canvas id="world"></canvas>
+			</div>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+	<div class="container" style="opacity:1;">
+	<div class="row login-error mx-auto">
+		<div class="col-12 mx-auto">
+			<div class="p-3 align-items-center" role="alert">	
+				<div class="d-block">
+				<i class="fa-solid fa-circle-exclamation" style="color: #DE3F44; vertical-align: middle;"></i>
+				<span class="alert-title ms-1">The following errors were found</span>
+				</div>
+				<ul class="error-list ms-2" type="square">
+				</ul>
+			</div>
+		</div>
+	</div>
+		<div class="row mt-3" >
+			<div class="col-md-4 col-xs-12 mx-auto ">
+				<div class="login-form text-center bg-transparent px-0 py-2">
+					<img class="img-fluid center-block" src="https://server1.lynomia.com:2005/themes/default/images/webuzo_light.png" alt="Panel Logo">
+			</div>
+		</div>
+	</div>
+			<div class="row">	
+			<div class="col-md-4 col-xs-12 mx-auto ">
+			
+				<div class="login-form py-5">
+					<form accept-charset="UTF-8" action="" method="post" name="loginform" class="mb-2">
+						<div class="form-group mb-4">
+							<label class="mb-1">Username</label>
+						<input type="text" name="username" autofocus="on" class="form-control" value="" id="username" placeholder="Username">
+					</div>
+					<div class="form-group">
+							<label class="mb-1">Password</label>
+						<input type="password" name="password" class="form-control" id="password" placeholder="Password">
+					</div>
+						<div class="form-group d-grid gap-2 mx-auto">
+							<button type="submit" name="login" value="Login" class="btn btn-primary p-3" style="border-radius:10px;" >Login</button>  
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</div>
+			<script src="https://server1.lynomia.com:2005/themes/default/js/trail.js?4.9.7"></script>
+		</body>
+	</html>
